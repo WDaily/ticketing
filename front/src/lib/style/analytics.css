@@ -1,0 +1,169 @@
+:global(body) {
+	margin: 0;
+	padding: 0;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.analytics-section {
+	width: 100vw;
+	min-height: 100vh;
+	background-color: #f8f8f8;
+	padding: 1rem;
+}
+
+.analytics-title {
+	color: #2c3e50;
+	text-align: center;
+	font-size: clamp(1.5rem, 5vw, 2.5rem);
+	font-weight: 700;
+	margin-bottom: 1.5rem;
+	letter-spacing: -0.5px;
+}
+
+.other-title {
+	text-align: center;
+	color: #2c3e50;
+	font-size: clamp(1rem, 4vw, 1.5rem);
+	font-weight: 600;
+	margin-bottom: 1.5rem;
+	margin-top: 0;
+}
+
+.progress-block {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+	align-items: flex-start;
+	justify-content: center;
+	margin-bottom: 1.5rem;
+	padding: 1.5rem;
+	background: rgba(255, 255, 255, 0.7);
+	border-radius: 15px;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(4px);
+	width: auto;
+}
+
+.progress {
+	border-radius: 15px;
+	background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+	width: 100%;
+	min-height: 220px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+	padding: 1rem;
+	flex: 0 1 auto;
+}
+
+.sections-block {
+	border-radius: 15px;
+	background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+	min-height: 220px;
+	padding: 1.5rem;
+	flex: 1 1 100%;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+	width: auto;
+}
+
+.sections {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	justify-content: center;
+	align-items: center;
+}
+
+.progress-charts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+	justify-content: center;
+	width: auto;
+	padding: 1.5rem;
+	background: rgba(255, 255, 255, 0.7);
+	border-radius: 15px;
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(4px);
+}
+
+.progress-chart {
+	background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+	border-radius: 15px;
+	padding: 1.5rem;
+	width: 100%;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+	flex: 1 1 100%;
+	min-width: 280px;
+}
+
+.error-container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+	padding: 1rem;
+	background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.error-message {
+	background: linear-gradient(135deg, #ff6b6b 0%, #ee5a52 100%);
+	color: white;
+	padding: 1.5rem;
+	border-radius: 15px;
+	font-size: clamp(0.9rem, 2vw, 1.1rem);
+	font-weight: 500;
+	text-align: center;
+	box-shadow: 0 8px 32px rgba(255, 107, 107, 0.3);
+	max-width: 90%;
+	width: 100%;
+}
+
+/* Tablet and larger screens */
+@media (min-width: 768px) {
+	.analytics-section {
+		padding: 2rem;
+	}
+
+	.progress-block {
+		gap: 2rem;
+		padding: 2rem;
+		margin-bottom: 2rem;
+	}
+
+	.progress {
+		max-width: 220px;
+		flex: 0 0 auto;
+	}
+
+	.sections-block {
+		flex: 1 1 auto;
+		min-width: auto;
+	}
+
+	.progress-chart {
+		flex: 1 1 45%;
+	}
+
+	.progress-charts {
+		gap: 2rem;
+		padding: 2rem;
+		justify-content: start;
+		width: auto;
+	}
+}
+
+@media(min-width: 1000px){
+	.progress-chart{
+		max-width: 300px;
+	}
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+	.progress-chart {
+		flex: 1 1 calc(50% - 1rem);
+		min-width: 400px;
+	}
+}

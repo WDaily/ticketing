@@ -1,0 +1,67 @@
+.receipt{
+	padding:10px;
+	box-shadow:0px 5px 10px 1px grey;
+	border-radius:20px;
+	width:350px; 
+	margin:1.1rem 0rem;
+} 
+
+.receipt-header{
+	text-align:center;
+	border-radius:20px 20px 0px 0px;
+	width:100%; 
+	height:55px;
+	background-color:teal;
+	display: grid;
+	place-content: center;
+} 
+
+.passanger-Information, .names{
+	display:flex;
+}
+
+.passanger-Information{
+	justify-content:center;
+}
+.passanger-Block{
+	width:45%;
+	margin:5px;
+}
+
+.names{
+	justify-content:space-around;
+	align-items:center;
+	width:100%;
+}
+
+.passanger-Block, .name-information{
+	justify-items:center;
+}
+
+p{
+	margin-left:0px;
+}
+
+.information{
+	font-size:11px;
+}
+
+.name-title{
+	font-size:20px;
+
+.name-icon{
+	background-color:grey;
+	width:25%;
+	height: 1px;
+}
+hr{
+	width:55%;
+}
+
+.receipt-text{
+	font-size: 11px;
+}
+.name-text{
+	font-size: 11px;
+	text-align: center;
+}

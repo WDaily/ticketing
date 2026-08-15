@@ -1,0 +1,171 @@
+a {
+	text-decoration:none;
+}
+
+body{
+	margin:0;
+	font-family: calibri;
+	min-height:100vh;
+}
+
+.brand{
+	color: teal;
+	font-size: x-large;
+	text-align: left;
+}
+
+.main-section{
+	display: grid;
+	min-height: 100vh;
+	justify-items: center;
+	align-items: start;
+}
+
+.header{
+	background-color:ivory;
+	display:flex;
+	align-items: center;
+	justify-content:space-between;
+	margin:0px;
+	padding:0px 10px;
+	min-height:55px;
+}
+
+.header-title{
+	color: ivory;
+	background-color: teal;
+	padding: 11px;
+	border-radius: 10px;
+}
+
+p{
+	margin:0;
+} 
+
+h1{
+	margin:0px;
+	font-size: larger;
+}
+
+.edit-style{
+	background-color:ivory;
+}
+
+.form-section{
+	justify-items: center;
+	align-content:center;
+	position:absolute;
+	height:155%;
+	width:100%;
+	top:0;
+	left:0;
+	background-color:rgba(0,0,0,0.5);
+	/*display:none;*/
+}
+
+.form-values, .form-button{
+	border:none;
+	background-color:transparent;
+	height:25px;
+}
+
+.form-button{
+	padding:10px;
+	font-size:14px;
+	width:75px;
+	margin: 10px;
+	height:fit-content;
+	border-radius: 5px;
+}
+
+.form-button:hover{
+	background-color:teal;
+}
+
+.form-values{
+	border-bottom:1px solid;
+	margin:0px;
+	width:100%;
+}
+
+.form-values:focus{
+	border-bottom:1px solid;
+	outline:none;
+}
+
+.form-inputs{
+	background-color:;
+	display:flex;
+	justify-content:space-around;
+	margin:5px;
+	width:100%;
+}
+
+/* Account Page Styles */
+.account-section {
+	display: grid;
+	place-items:center;
+	min-height: 100vh;
+	padding: 20px;
+	background-color: #f5f5f5;
+}
+
+.account-form {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	background-color: transparent;
+	padding: 50px;
+	border-radius: 8px;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+	width: 100%;
+	max-width: 400px;
+}
+
+.title{
+	color:black;
+}
+
+.account-label {
+	font-weight: 500;
+	color: black;
+	margin-top: 10px;
+	font-size: 14px;
+}
+
+.form-input {
+	padding: 10px;
+	border: 1px solid grey;
+	border-radius: 10px;
+	background-color: transparent;
+	font-size: 14px;
+	font-family: calibri;
+	transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+	outline: none;
+	border-color: teal;
+	box-shadow: 0 0 5px rgba(0, 128, 128, 0.3);
+}
+
+.account-button {
+	padding: 11px 20px;
+	background-color: teal;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	font-size: 16px;
+	font-weight: 700;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+	margin-top: 10px;
+}
+
+.account-button:hover {
+	background-color: #008080;
+}
+
+.account-button:active {
+	transform: scale(0.98);
+}

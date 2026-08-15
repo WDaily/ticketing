@@ -1,0 +1,125 @@
+.display-section{
+	place-items:center;
+}
+
+.display{
+	display:flex;
+	background-color:teal;
+	align-items:center;
+	border-radius:5px;
+	margin:10px;
+	padding: 10px;
+}
+
+.text-display{
+	width:300px;
+}
+
+.icon-display{
+	align-items:center;
+	display:flex;
+
+}
+
+a, button{
+	background-color:transparent;
+	border:1px solid;
+	border-radius:0.5rem;
+	margin:5px;
+	padding:0.5rem;
+}
+
+a{text-decoration:none;color:black;}
+
+.edit-form{
+	border:1px solid;
+	border-radius:5px;
+	margin:20px;
+	padding:20px;
+	width: 350px;
+}
+
+label, .form-values, .form-button{
+	display:block;
+}
+
+.filter-header{
+	display: grid;
+	place-content: center;
+	padding: 1rem;
+	margin: 1rem 0.5rem;
+	background-color: teal;
+	border-radius: 5px;
+}
+
+.events-display{
+	width: fit-content;
+	border:1px solid;
+	background-color: ivory;
+	display: grid;
+	place-items: center;
+}
+
+.events{
+
+	width:fit-content;
+	border:none;
+	margin: 5px;
+	padding: 5px;
+}
+
+.form-cancel{
+	margin:10px;
+}
+
+.filter-button{
+	letter-spacing: 1.1px;
+}
+
+.events-section{
+	width:350px;
+}
+
+.view{
+	width:100%;
+}
+
+.display-block{
+	display: grid;
+	place-items: center;
+	border-radius: 5px;
+	margin: 10px 0px;
+	padding: 5px;
+	box-shadow: 0px 5px 10px 1px grey;
+	width:350px;
+}
+
+.list-button{
+	width:350px;
+	text-align: center;
+	border: none;
+	padding: 0.5rem 0rem;
+	margin:5px 0px;
+}
+
+.show-events:hover{
+	background-color: teal;
+}
+
+.list-button:hover{
+	background-color: teal;
+	border-radius: 1px;
+}
+
+.events-section{
+	width: 100%;
+}
+
+.view-section{
+	display: grid;
+	place-items: center;
+}
+
+.form-style{
+	height: 100%;
+}

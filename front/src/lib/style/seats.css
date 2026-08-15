@@ -1,0 +1,144 @@
+.processed{
+	border-radius: 10px;
+	display: grid;
+	place-items: center;
+	background-color: ivory;
+	height: 10rem;
+	width: 350px;
+} 
+
+button{
+	background-color:transparent;
+	border:1px solid;
+	border-radius:0.5rem;
+	margin:5px;
+	padding:0.5rem;
+}
+
+.seats-section{
+	min-height: 100vh;
+	display:grid;
+	align-items:start;
+	justify-items:center;
+}
+
+.seats{
+	border-radius:10px;
+	margin:20px;
+	box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+}
+
+.seat-title{
+	color: black;
+}
+
+.topics{
+	color: black;
+}
+
+p{
+	color:grey;
+}
+
+hr{
+	margin:10px;
+	color: teal;
+}
+
+.seats-block{
+	margin: 10px;
+}
+
+.seats-form{
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	background-color: transparent;
+	padding: 10px;
+	border-radius: 8px;
+	width: 300px;
+	max-width: 400px;
+	margin:20px;
+}
+
+.seat-title,h1{
+}
+
+.form-button{
+	width: fit-content;
+}
+
+.purchase-section{
+	position: absolute;
+	background-color: rgba(0, 0, 0, 0.5);
+	display: grid;
+	place-items: center;
+	width: 100%;
+	height:100%;
+}
+
+.purchase-form{
+	background-color: ivory;
+	width: 350px;
+}
+
+.purchase-items{
+	display: flex;
+}
+
+.number-section{
+	display: flex;
+	align-items: center;
+}
+
+/* Ensure number inputs are compact */
+input[type="number"]{ min-width: 5rem; max-width: 100%; }
+
+/* Button sizing & states (no color changes) */
+.form-button,
+button{
+	/*padding: 0.52rem 0.9rem;*/
+	border-radius: 8px;
+	font-weight: 500;
+	cursor: pointer;
+}
+
+.form-button[disabled]{ opacity: 0.6; cursor: not-allowed; transform: none; }
+
+/* Purchase modal: ensure accessible centering and sizing */
+.purchase-section{
+	position: fixed;
+	inset: 0;
+	display: grid;
+	align-items: center;
+	justify-content: center;
+	padding: 1rem;
+	box-sizing: border-box;
+}
+
+.purchase{
+	width: 100%;
+	max-width: 560px;
+	padding: 0.85rem;
+	border-radius: 8px;
+	box-sizing: border-box;
+}
+
+.purchase-form, .edit-form{
+	display:flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	padding: 0.75rem;
+	box-sizing: border-box;
+}
+
+/* Purchase items: clearer spacing and wrapping */
+.purchase-items{
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem;
+}
+
+.purchase-label{
+	font-size: larger;
+}

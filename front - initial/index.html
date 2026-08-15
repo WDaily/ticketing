@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+   <link rel="stylesheet" type="text/css" href="/static/similar.css">
+   <link rel="stylesheet" type="text/css" href="/static/event.css">
+   <link rel="stylesheet" type="text/css" href="/static/seats.css">
+   <link rel="stylesheet" type="text/css" href="/static/receipt.css">
+   
+   <title>Events</title>
+</head>
+<body>
+   <header Id ="header" class="header">
+      <h1 class="header-icon">Event</h1>
+      
+   </header>
+
+   <div class="main-section">
+      <div class="display-section">
+         <form class="edit-form filter-form">
+            <div class = "filter-header">
+               <h1>Filter Events</h1>
+            </div>
+            <input class="form-values texts" type="text" placeholder="Name" autocomplete>
+            <input class="form-values texts" type="text" placeholder="Date" autocomplete>
+            <div class="form-inputs">
+               <input class="form-button filter-button" type="button" value="Filter" >
+            </div>
+         </form>
+         <div class="events-section">
+            <div class="view">
+               <button class="show-events">View All</button>
+            </div>
+            <div class="view-section">
+               
+            </div>
+            <div class ="form-section">
+               <div class = "events-display">
+                  <div class="edit-form edit-style events">
+                     
+                  </div>
+                  <input class="form-button form-cancel" type="button" value="Cancel">
+               </div>
+            </div>
+         </div>
+      </div>
+      <!--<div class="display-section">
+        <a href="/event" data-path> events form</a>
+        <--<a href="/seats" data-path> events form</a>
+        <a href="/receipt" data-path> events form</a>
+      </div>-->
+   </div>
+   
+<script type="module" src ="/static/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+button{
+	background-color:transparent;
+	border:1px solid;
+	border-radius:0.5rem;
+	margin:5px;
+	padding:0.5rem;
+}
+
+.event{
+	margin:50px 0px;
+	padding:10px;
+	width:200px;
+}
+
+.done-tile{
+	background-color:ivory;
+	height:150px;
+	place-content:center;
+}
+
+.form-values{
+	display:block;
+}
+
+.seat-row{
+	display:flex;
+	justify-content:space-between;
+	border-radius:50px;
+	width:100%;
+	background-color:;
+}
+
+.seat-initial{
+	justify-content:end;
+}
+
+.seat{
+	width:2.17rem;
+	height:2.17rem;
+	margin:5px;
+	border-radius:10px;
+	border:1px solid teal;
+	color: transparent;
+}
+
+.seat-pair{
+	display:flex;
+}
+
+.booked{
+	background-color:green;
+	border: 2px solid green;
+}
+
+.select{
+	background-color:teal;
+}
+
+/* Checkout styling*/
+.checkout-group{
+	justify-items:center;
+	display:block;
+}
+
+.checkout-form{
+	background-color:ivory;
+	margin: 10px;
+	padding:20px;
+	width:310px;
+}
+
+.checkout-button{
+	text-align: center;
+}
+
+.description{
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	width: 200px;
+	margin: 10px 0px;
+}
+
+.description-block{
+	display: block;
+}
+
+.description-seat{
+	height: 25px;
+	width: 20px;
+}
+
+.description-text{
+	text-align: center;
+	font-size: 11px;
+}
+
+.eventArea{
+	display: grid;
+	place-items: center;
+}
+
+.proceed-Button{
+	width:200px;
+	margin: 20px 0px;
+	padding: 10px 0px;
+}
+
+.proceed-Button:hover{
+	background-color: teal;
+}
+
+.input-Tile{
+	margin: 10px 0px;
+}
+
+.seat-path{
+	width:100%;
+	height:20px;
+}
+
+.stage-text{
+	text-align: center;
+}
